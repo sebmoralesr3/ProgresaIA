@@ -1,0 +1,21 @@
+<svg width="88" height="92" viewBox="0 0 88 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_75_3307)">
+<path d="M46.0546 86.2655C44.4116 86.2738 42.7821 85.967 41.2547 85.3615C36.8683 83.5975 33.9099 79.8584 31.366 76.0808C31.0037 75.5427 30.6503 74.9987 30.306 74.4489C19.1405 75.3265 11.6669 73.5073 7.48539 68.9154C6.29693 67.6189 5.37827 66.0989 4.78288 64.4439C4.1875 62.7889 3.9273 61.0321 4.01742 59.2756C4.26438 55.2479 6.0932 51.481 9.10537 48.7958C17.1661 41.5159 30.0972 40.9383 40.7403 43.0055C38.6739 32.3609 39.2523 19.4299 46.5322 11.3701C49.2173 8.35825 52.9839 6.52974 57.0113 6.28295C58.7673 6.19311 60.5236 6.4533 62.1782 7.04839C63.8327 7.64347 65.3524 8.56157 66.6488 9.74928C71.2424 13.9332 73.0568 21.4075 72.1832 32.5705C72.7464 32.9241 73.2872 33.2744 73.8152 33.6312C77.5935 36.1752 81.3319 39.1351 83.0959 43.5191C84.7879 47.7246 84.0719 52.8829 81.2263 56.9796C76.7911 63.3691 68.6832 64.7371 61.5281 63.7931C62.4713 70.9521 61.1017 79.0576 54.7137 83.4927C52.1747 85.2724 49.1552 86.2393 46.0546 86.2655Z" fill="url(#paint0_radial_75_3307)"/>
+</g>
+<defs>
+<filter id="filter0_d_75_3307" x="-6" y="-3.73438" width="100" height="100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.992157 0 0 0 0 0.878431 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_75_3307"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_75_3307" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_75_3307" cx="0" cy="0" r="1" gradientTransform="matrix(-5.13552 34.0541 -34.0541 -5.13543 49.1355 52.2115)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF6C4"/>
+<stop offset="1" stop-color="#FEAD01"/>
+</radialGradient>
+</defs>
+</svg>
